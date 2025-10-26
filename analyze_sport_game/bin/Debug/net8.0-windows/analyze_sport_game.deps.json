@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "analyze_sport_game/1.0.0": {
+        "runtime": {
+          "analyze_sport_game.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "analyze_sport_game/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
